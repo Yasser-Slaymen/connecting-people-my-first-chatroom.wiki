@@ -4,7 +4,8 @@ Daarvoor had hij geen ervaring met het bouwen van een chatroom, dus begon ik een
 
 
  
-`const moment = require('moment') 
+`
+const moment = require('moment') 
   
 function formatMessage(username,text) {  
    return {       
@@ -14,4 +15,5 @@ function formatMessage(username,text) {
   
  } }  
 
- module.exports = formatMessage`
+ module.exports = formatMessage
+`
