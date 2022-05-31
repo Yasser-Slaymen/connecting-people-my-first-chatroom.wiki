@@ -1,4 +1,0 @@
-# Welcome to the connecting-people-my-first-chatroom wiki!
-
-* [🔅Analyse](https://github.com/Yasser-Slaymen/connecting-people-my-first-chatroom/wiki/%F0%9F%8E%A2--Analyse)
-* [🏗️Bouwen](https://github.com/Yasser-Slaymen/connecting-people-my-first-chatroom/wiki/%F0%9F%8F%97Bouwen)
